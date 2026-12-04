@@ -1,6 +1,6 @@
 #include<iostream>
 using namespace std ;
-//reverse a string 
+//reverse a string l
 int main(){
     string s  ="hello";
     string rev = "";
