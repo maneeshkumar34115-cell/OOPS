@@ -38,11 +38,13 @@ int main(){
  Student s4(45);
  Student s5 = s1;
  s5.name = "anuj";// deep copy 
+ Student s7(s1);
 
 cout<<s1.name<<s1.gpa<<s1.rno<<endl;
 cout<<s2.name<<s2.gpa<<s2.rno<<endl;
 cout<<s3.name<<s3.gpa<<s3.rno<<endl;
 cout<<s5.name<<s5.gpa<<s5.rno<<endl;
+cout<<s7.name<<s7.gpa<<s7.rno<<endl;
 cout<<s4.rno<<endl;
     return 0;
 }
