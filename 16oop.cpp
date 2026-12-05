@@ -1,6 +1,6 @@
 #include<iostream>
 using namespace std;
-
+// use of this keyword 
 class Cricketer{
 public:
 string name;
@@ -9,7 +9,7 @@ Cricketer(string name,int runs){
     this->name = name;
     this->runs = runs;
 }
-};
+};//stirng name ko name batane ke liey this - > keyword ka use ho rha hai 
 
 int main(){
 Cricketer c1("Virat Kohli",250);
