@@ -13,7 +13,11 @@ Cricketer(string name,int run,float avg){
           this->avg = avg;
 }
 void print(){
-    cout<<name<<run<<avg<<endl;
+    cout<<this->name<<this->run<<this->avg<<endl;
+    cout<<this->name<<endl; // it is work same 
+}
+int matches(){
+    return run/avg;
 }
 };
 
@@ -24,7 +28,7 @@ int main(){
     c1.print();
     c2.print();
 
-
+    cout<<c1.matches()<<endl;
 
     
     return 0;
