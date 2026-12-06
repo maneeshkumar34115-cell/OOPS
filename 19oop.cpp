@@ -30,6 +30,7 @@ int main(){
    
      Cricketer* p1 = &c1;
     cout<<p1->name<<endl;
+    cout<<(*p1).name<<endl;
     cout<<p1->run<<endl;//c1.runs
     cout<<c1.avg<<endl;
     p1->name = "maneesh";
