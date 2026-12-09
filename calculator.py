@@ -1,3 +1,9 @@
-x = int(input("what is x ?"))
-y = int(input("what is y ?"))
-print(x+y)
+def main():
+    name = input("what your name? ")
+    hello(name)
+
+
+def hello(to="world"):
+    print("hello",to)
+
+main()
