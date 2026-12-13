@@ -1,11 +1,7 @@
-x = int(input("what is the x ? "))
-y = int(input("what is the y ? "))
+def main():
+    meow(3)
 
-if x > y:
-    print("x is bigger")
-else:
-    if x < y:
-        print("y is bigger")
-    else:
-        print("x an dy are equal ")
-
+def meow(n):
+    for _ in range(n):
+        print("meow")
+main()
