@@ -1,23 +1,29 @@
 
 #include <iostream>
 using namespace std;
-
-void printNumbers(int n) {
-    if (n == 0) {
-        return;
+ 
+void sayDigit(int n ,string arr[]){
+    //base case 
+    if(n == 0){
+        return ;
     }
-    cout << n << " ";
-    printNumbers(n - 1);
+    int digit = n % 10;
+    n = n /10;
+     sayDigit(n,arr); 
 
-   
+    cout<<arr[digit]<<" ";
+    //recursive call
+    
+
 }
 
+
 int main() {
-    int n;
-    cout << "Enter N: ";
-    cin >> n;
+string arr[10] = {"zero","one","two","three","four","five","six","seven","eight","nine"};
 
-    printNumbers(n);
+int n;
+cin>>n;
+sayDigit(n,arr);
 
-    return 0;
+    
 }
