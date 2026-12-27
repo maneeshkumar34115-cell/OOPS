@@ -14,7 +14,7 @@ bool sorted(int arr[],int size){
   }
 }
 int main(){
-int arr[]={1,2,3,6,8,9};
+int arr[]={1,2,3,6,0,8,9};
 int size = 6;
 int ans = sorted(arr,size);
 if(ans){
